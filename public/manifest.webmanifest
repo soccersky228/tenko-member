@@ -1,6 +1,6 @@
 {
-  "name": "確認くん メンバー用",
-  "short_name": "確認くん メンバー用",
+  "name": "確認くん",
+  "short_name": "確認くん",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#f4f7fb",
