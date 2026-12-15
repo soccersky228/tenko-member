@@ -169,7 +169,7 @@ export default function MemberPage() {
 
   return (
     <main className="shell">
-      <div className="top"><div className="brand">現場点呼 メンバー用</div></div>
+      <div className="top"><div className="brand">確認くん メンバー用</div></div>
       {error && <div className="error">{error}</div>}
       {pending && screen === 'home' && (
         <div className="notice">
